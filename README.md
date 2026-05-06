@@ -1,2 +1,14 @@
 # Project3_CloudComputing
 Discord Chalice lambda deployment 
+
+What data source you tracked and why.
+I chose to track the top sellers in the steam game store. I chose this because I like video games and I think it's interesting and informative to see what people are currently buying most. 
+ 
+How often it's sampled and what the storage schema looks like.
+The data is sampled every hour and is stored in a DynamoDB. The partion key is: ` `and the sort key is: `ingested_at` for when the data came in. 
+
+A description of each API resource and what it returns.
+The `/current` endpoint returns 
+The `/trend` endpoint rerurns the game that appears the most in the top 10 and its frequency and the top 3 frequencies
+The `/plot` endpoint returns a plot of the changing rankings of the games for the last 30 hours 
+Any stretch goals you added.
