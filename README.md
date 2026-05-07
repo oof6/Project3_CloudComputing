@@ -6,7 +6,7 @@ I chose to track the top sellers in the steam game store. I chose this because I
  
 ##### How often it's sampled and what the storage schema looks like.
 
-The data is sampled every hour and is stored in a DynamoDB. The partion key is: ` `and the sort key is: `ingested_at` for when the data came in. 
+The data is sampled every hour and is stored in a DynamoDB. The partion key is: `data_type `and the sort key is: `ingested_at` for when the data came in. It also has attributes `results_preview` to see the games, `top_game` which has the current #1 game,  and `total_count` which is the total number of results recieved.   
 
 ##### A description of each API resource and what it returns.
 
